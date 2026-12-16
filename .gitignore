@@ -1,8 +1,6 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
-# dependencies
-/node_modules
-/.pnp
+# Dependencies
+node_modules/
+.pnp
 .pnp.*
 .yarn/*
 !.yarn/patches
@@ -10,39 +8,54 @@
 !.yarn/releases
 !.yarn/versions
 
-# testing
-/coverage
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
-# next.js
-/.next/
-/out/
+# Google ADK local session storage & SQLite DBs
+.adk/
+*.db
+*.sqlite
+*.sqlite3
 
-# production
-/build
+# Testing & Coverage
+coverage/
+htmlcov/
+.coverage
 
-# misc
-.DS_Store
-*.pem
+# Next.js & Build Outputs
+.next/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
 
-# debug
+# Environment Variables (keep .env.example tracked)
+.env
+.env*.local
+!.env.example
+
+# Debug & Logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
+*.log
 
-# local env files
-.env*.local
-.env
-
-# vercel
-.vercel
-
-# typescript
-*.tsbuildinfo
-next-env.d.ts
-
-# cache
-.cache
+# Cache & Misc
+.cache/
 .eslintcache
-.turbo
-.swc
+.turbo/
+.swc/
+.vercel
+.DS_Store
+Thumbs.db
+*.pem
+.vscode/
